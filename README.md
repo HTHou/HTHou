@@ -6,7 +6,7 @@
    
 Joined Github **9** years ago.
 
-Since then I pushed **4357** commits, opened **69** issues, submitted **1498** pull requests, received **1** stars across **19** personal projects and contributed to **37** public repositories.
+Since then I pushed **4358** commits, opened **69** issues, submitted **1499** pull requests, received **1** stars across **19** personal projects and contributed to **37** public repositories.
 
 Most used languages across my projects:
 
@@ -32,16 +32,6 @@ Most used languages across my projects:
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#19484](https://github.com/apache/iotdb/issues/19484) in [apache/iotdb](https://github.com/apache/iotdb)
-2. 🗣 Commented on [#4163](https://github.com/apache/thrift/pull/4163#issuecomment-7332227014) in [apache/thrift](https://github.com/apache/thrift)
-3. 🗣 Commented on [#4163](https://github.com/apache/thrift/pull/4163#issuecomment-7299337805) in [apache/thrift](https://github.com/apache/thrift)
-4. 🎉 Merged PR [#19452](https://github.com/apache/iotdb/pull/19452) in [apache/iotdb](https://github.com/apache/iotdb)
-5. 💪 Opened PR [#19452](https://github.com/apache/iotdb/pull/19452) in [apache/iotdb](https://github.com/apache/iotdb)
-6. 💪 Opened PR [#19448](https://github.com/apache/iotdb/pull/19448) in [apache/iotdb](https://github.com/apache/iotdb)
-7. 🔒 Closed issue [#19433](https://github.com/apache/iotdb/issues/19433) in [apache/iotdb](https://github.com/apache/iotdb)
-8. 🎉 Merged PR [#19447](https://github.com/apache/iotdb/pull/19447) in [apache/iotdb](https://github.com/apache/iotdb)
-9. 💪 Opened PR [#19447](https://github.com/apache/iotdb/pull/19447) in [apache/iotdb](https://github.com/apache/iotdb)
-10. 🗣 Commented on [#8908](https://github.com/google/guava/issues/8908#issuecomment-7231582572) in [google/guava](https://github.com/google/guava)
 <!--END_SECTION:activity-->
 
 <!--

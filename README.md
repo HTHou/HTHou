@@ -32,6 +32,16 @@ Most used languages across my projects:
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
+1. 💪 Opened PR [#19628](https://github.com/apache/iotdb/pull/19628) in [apache/iotdb](https://github.com/apache/iotdb)
+2. 🗣 Commented on [#4225](https://github.com/apache/thrift/pull/4225#issuecomment-7686260150) in [apache/thrift](https://github.com/apache/thrift)
+3. 🗣 Commented on [#4163](https://github.com/apache/thrift/pull/4163#issuecomment-7618303967) in [apache/thrift](https://github.com/apache/thrift)
+4. 🎉 Merged PR [#19616](https://github.com/apache/iotdb/pull/19616) in [apache/iotdb](https://github.com/apache/iotdb)
+5. 🎉 Merged PR [#19615](https://github.com/apache/iotdb/pull/19615) in [apache/iotdb](https://github.com/apache/iotdb)
+6. 🗣 Commented on [#17237](https://github.com/apache/iotdb/pull/17237#issuecomment-7615663863) in [apache/iotdb](https://github.com/apache/iotdb)
+7. 🗣 Commented on [#17236](https://github.com/apache/iotdb/pull/17236#issuecomment-7615655950) in [apache/iotdb](https://github.com/apache/iotdb)
+8. 💪 Opened PR [#19616](https://github.com/apache/iotdb/pull/19616) in [apache/iotdb](https://github.com/apache/iotdb)
+9. 💪 Opened PR [#19615](https://github.com/apache/iotdb/pull/19615) in [apache/iotdb](https://github.com/apache/iotdb)
+10. 🎉 Merged PR [#1228](https://github.com/apache/tsfile/pull/1228) in [apache/tsfile](https://github.com/apache/tsfile)
 <!--END_SECTION:activity-->
 
 <!--

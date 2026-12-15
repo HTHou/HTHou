@@ -6,7 +6,7 @@
    
 Joined Github **9** years ago.
 
-Since then I pushed **4366** commits, opened **69** issues, submitted **1505** pull requests, received **1** stars across **19** personal projects and contributed to **36** public repositories.
+Since then I pushed **4369** commits, opened **69** issues, submitted **1509** pull requests, received **1** stars across **19** personal projects and contributed to **36** public repositories.
 
 Most used languages across my projects:
 
@@ -32,16 +32,6 @@ Most used languages across my projects:
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1735](https://github.com/apache/ratis/pull/1735#issuecomment-7694134260) in [apache/ratis](https://github.com/apache/ratis)
-2. 🔒 Closed issue [#19634](https://github.com/apache/iotdb/issues/19634) in [apache/iotdb](https://github.com/apache/iotdb)
-3. 🗣 Commented on [#19635](https://github.com/apache/iotdb/pull/19635#issuecomment-7691456053) in [apache/iotdb](https://github.com/apache/iotdb)
-4. 🎉 Merged PR [#19628](https://github.com/apache/iotdb/pull/19628) in [apache/iotdb](https://github.com/apache/iotdb)
-5. 💪 Opened PR [#19628](https://github.com/apache/iotdb/pull/19628) in [apache/iotdb](https://github.com/apache/iotdb)
-6. 🗣 Commented on [#4225](https://github.com/apache/thrift/pull/4225#issuecomment-7686260150) in [apache/thrift](https://github.com/apache/thrift)
-7. 🗣 Commented on [#4163](https://github.com/apache/thrift/pull/4163#issuecomment-7618303967) in [apache/thrift](https://github.com/apache/thrift)
-8. 🎉 Merged PR [#19616](https://github.com/apache/iotdb/pull/19616) in [apache/iotdb](https://github.com/apache/iotdb)
-9. 🎉 Merged PR [#19615](https://github.com/apache/iotdb/pull/19615) in [apache/iotdb](https://github.com/apache/iotdb)
-10. 🗣 Commented on [#17237](https://github.com/apache/iotdb/pull/17237#issuecomment-7615663863) in [apache/iotdb](https://github.com/apache/iotdb)
 <!--END_SECTION:activity-->
 
 <!--

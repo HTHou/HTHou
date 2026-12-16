@@ -32,16 +32,6 @@ Most used languages across my projects:
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#255](https://github.com/apache/ratis-thirdparty/pull/255) in [apache/ratis-thirdparty](https://github.com/apache/ratis-thirdparty)
-2. 🗣 Commented on [#256](https://github.com/apache/ratis-thirdparty/pull/256#issuecomment-7727875315) in [apache/ratis-thirdparty](https://github.com/apache/ratis-thirdparty)
-3. 🎉 Merged PR [#256](https://github.com/apache/ratis-thirdparty/pull/256) in [apache/ratis-thirdparty](https://github.com/apache/ratis-thirdparty)
-4. 🗣 Commented on [#255](https://github.com/apache/ratis-thirdparty/pull/255#issuecomment-7727475337) in [apache/ratis-thirdparty](https://github.com/apache/ratis-thirdparty)
-5. 🗣 Commented on [#1658](https://github.com/apache/infrastructure-actions/pull/1658#issuecomment-7727432083) in [apache/infrastructure-actions](https://github.com/apache/infrastructure-actions)
-6. 🗣 Commented on [#255](https://github.com/apache/ratis-thirdparty/pull/255#issuecomment-7727323917) in [apache/ratis-thirdparty](https://github.com/apache/ratis-thirdparty)
-7. 💪 Opened PR [#256](https://github.com/apache/ratis-thirdparty/pull/256) in [apache/ratis-thirdparty](https://github.com/apache/ratis-thirdparty)
-8. 🗣 Commented on [#254](https://github.com/apache/ratis-thirdparty/pull/254#issuecomment-7726889393) in [apache/ratis-thirdparty](https://github.com/apache/ratis-thirdparty)
-9. 🗣 Commented on [#255](https://github.com/apache/ratis-thirdparty/pull/255#issuecomment-7726854900) in [apache/ratis-thirdparty](https://github.com/apache/ratis-thirdparty)
-10. 🎉 Merged PR [#254](https://github.com/apache/ratis-thirdparty/pull/254) in [apache/ratis-thirdparty](https://github.com/apache/ratis-thirdparty)
 <!--END_SECTION:activity-->
 
 <!--

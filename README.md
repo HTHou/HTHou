@@ -32,16 +32,16 @@ Most used languages across my projects:
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#19287](https://github.com/apache/iotdb/pull/19287) in [apache/iotdb](https://github.com/apache/iotdb)
-2. 🎉 Merged PR [#19734](https://github.com/apache/iotdb/pull/19734) in [apache/iotdb](https://github.com/apache/iotdb)
-3. 🗣 Commented on [#261](https://github.com/apache/ratis-thirdparty/pull/261#issuecomment-7984112337) in [apache/ratis-thirdparty](https://github.com/apache/ratis-thirdparty)
-4. 🗣 Commented on [#19734](https://github.com/apache/iotdb/pull/19734#issuecomment-7982904325) in [apache/iotdb](https://github.com/apache/iotdb)
-5. 🗣 Commented on [#261](https://github.com/apache/ratis-thirdparty/pull/261#issuecomment-7977316875) in [apache/ratis-thirdparty](https://github.com/apache/ratis-thirdparty)
-6. 🎉 Merged PR [#19753](https://github.com/apache/iotdb/pull/19753) in [apache/iotdb](https://github.com/apache/iotdb)
-7. 🗣 Commented on [#19699](https://github.com/apache/iotdb/pull/19699#issuecomment-7940821299) in [apache/iotdb](https://github.com/apache/iotdb)
-8. 💪 Opened PR [#19753](https://github.com/apache/iotdb/pull/19753) in [apache/iotdb](https://github.com/apache/iotdb)
-9. 🎉 Merged PR [#19736](https://github.com/apache/iotdb/pull/19736) in [apache/iotdb](https://github.com/apache/iotdb)
-10. 🗣 Commented on [#19734](https://github.com/apache/iotdb/pull/19734#issuecomment-7915523929) in [apache/iotdb](https://github.com/apache/iotdb)
+1. ❌ Closed PR [#18708](https://github.com/apache/iotdb/pull/18708) in [apache/iotdb](https://github.com/apache/iotdb)
+2. 🎉 Merged PR [#19287](https://github.com/apache/iotdb/pull/19287) in [apache/iotdb](https://github.com/apache/iotdb)
+3. 🎉 Merged PR [#19734](https://github.com/apache/iotdb/pull/19734) in [apache/iotdb](https://github.com/apache/iotdb)
+4. 🗣 Commented on [#261](https://github.com/apache/ratis-thirdparty/pull/261#issuecomment-7984112337) in [apache/ratis-thirdparty](https://github.com/apache/ratis-thirdparty)
+5. 🗣 Commented on [#19734](https://github.com/apache/iotdb/pull/19734#issuecomment-7982904325) in [apache/iotdb](https://github.com/apache/iotdb)
+6. 🗣 Commented on [#261](https://github.com/apache/ratis-thirdparty/pull/261#issuecomment-7977316875) in [apache/ratis-thirdparty](https://github.com/apache/ratis-thirdparty)
+7. 🎉 Merged PR [#19753](https://github.com/apache/iotdb/pull/19753) in [apache/iotdb](https://github.com/apache/iotdb)
+8. 🗣 Commented on [#19699](https://github.com/apache/iotdb/pull/19699#issuecomment-7940821299) in [apache/iotdb](https://github.com/apache/iotdb)
+9. 💪 Opened PR [#19753](https://github.com/apache/iotdb/pull/19753) in [apache/iotdb](https://github.com/apache/iotdb)
+10. 🎉 Merged PR [#19736](https://github.com/apache/iotdb/pull/19736) in [apache/iotdb](https://github.com/apache/iotdb)
 <!--END_SECTION:activity-->
 
 <!--

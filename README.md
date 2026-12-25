@@ -32,6 +32,16 @@ Most used languages across my projects:
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
+1. 💪 Opened PR [#19809](https://github.com/apache/iotdb/pull/19809) in [apache/iotdb](https://github.com/apache/iotdb)
+2. 💪 Opened PR [#1316](https://github.com/apache/tsfile/pull/1316) in [apache/tsfile](https://github.com/apache/tsfile)
+3. 🎉 Merged PR [#19797](https://github.com/apache/iotdb/pull/19797) in [apache/iotdb](https://github.com/apache/iotdb)
+4. 🗣 Commented on [#19797](https://github.com/apache/iotdb/pull/19797#issuecomment-8055073413) in [apache/iotdb](https://github.com/apache/iotdb)
+5. 💪 Opened PR [#19797](https://github.com/apache/iotdb/pull/19797) in [apache/iotdb](https://github.com/apache/iotdb)
+6. ❌ Closed PR [#18708](https://github.com/apache/iotdb/pull/18708) in [apache/iotdb](https://github.com/apache/iotdb)
+7. 🎉 Merged PR [#19287](https://github.com/apache/iotdb/pull/19287) in [apache/iotdb](https://github.com/apache/iotdb)
+8. 🎉 Merged PR [#19734](https://github.com/apache/iotdb/pull/19734) in [apache/iotdb](https://github.com/apache/iotdb)
+9. 🗣 Commented on [#261](https://github.com/apache/ratis-thirdparty/pull/261#issuecomment-7984112337) in [apache/ratis-thirdparty](https://github.com/apache/ratis-thirdparty)
+10. 🗣 Commented on [#19734](https://github.com/apache/iotdb/pull/19734#issuecomment-7982904325) in [apache/iotdb](https://github.com/apache/iotdb)
 <!--END_SECTION:activity-->
 
 <!--

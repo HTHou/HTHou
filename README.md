@@ -32,16 +32,16 @@ Most used languages across my projects:
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#214](https://github.com/yawkat/lz4-java/issues/214) in [yawkat/lz4-java](https://github.com/yawkat/lz4-java)
-2. 🎉 Merged PR [#1319](https://github.com/apache/tsfile/pull/1319) in [apache/tsfile](https://github.com/apache/tsfile)
-3. 💪 Opened PR [#1319](https://github.com/apache/tsfile/pull/1319) in [apache/tsfile](https://github.com/apache/tsfile)
-4. 🎉 Merged PR [#1318](https://github.com/apache/tsfile/pull/1318) in [apache/tsfile](https://github.com/apache/tsfile)
-5. 💪 Opened PR [#1318](https://github.com/apache/tsfile/pull/1318) in [apache/tsfile](https://github.com/apache/tsfile)
-6. 💪 Opened PR [#19809](https://github.com/apache/iotdb/pull/19809) in [apache/iotdb](https://github.com/apache/iotdb)
-7. 💪 Opened PR [#1316](https://github.com/apache/tsfile/pull/1316) in [apache/tsfile](https://github.com/apache/tsfile)
-8. 🎉 Merged PR [#19797](https://github.com/apache/iotdb/pull/19797) in [apache/iotdb](https://github.com/apache/iotdb)
-9. 🗣 Commented on [#19797](https://github.com/apache/iotdb/pull/19797#issuecomment-8055073413) in [apache/iotdb](https://github.com/apache/iotdb)
-10. 💪 Opened PR [#19797](https://github.com/apache/iotdb/pull/19797) in [apache/iotdb](https://github.com/apache/iotdb)
+1. 🎉 Merged PR [#1316](https://github.com/apache/tsfile/pull/1316) in [apache/tsfile](https://github.com/apache/tsfile)
+2. ❗ Opened issue [#214](https://github.com/yawkat/lz4-java/issues/214) in [yawkat/lz4-java](https://github.com/yawkat/lz4-java)
+3. 🎉 Merged PR [#1319](https://github.com/apache/tsfile/pull/1319) in [apache/tsfile](https://github.com/apache/tsfile)
+4. 💪 Opened PR [#1319](https://github.com/apache/tsfile/pull/1319) in [apache/tsfile](https://github.com/apache/tsfile)
+5. 🎉 Merged PR [#1318](https://github.com/apache/tsfile/pull/1318) in [apache/tsfile](https://github.com/apache/tsfile)
+6. 💪 Opened PR [#1318](https://github.com/apache/tsfile/pull/1318) in [apache/tsfile](https://github.com/apache/tsfile)
+7. 💪 Opened PR [#19809](https://github.com/apache/iotdb/pull/19809) in [apache/iotdb](https://github.com/apache/iotdb)
+8. 💪 Opened PR [#1316](https://github.com/apache/tsfile/pull/1316) in [apache/tsfile](https://github.com/apache/tsfile)
+9. 🎉 Merged PR [#19797](https://github.com/apache/iotdb/pull/19797) in [apache/iotdb](https://github.com/apache/iotdb)
+10. 🗣 Commented on [#19797](https://github.com/apache/iotdb/pull/19797#issuecomment-8055073413) in [apache/iotdb](https://github.com/apache/iotdb)
 <!--END_SECTION:activity-->
 
 <!--

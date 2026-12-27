@@ -32,6 +32,16 @@ Most used languages across my projects:
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
+1. ❗ Opened issue [#800](https://github.com/xerial/snappy-java/issues/800) in [xerial/snappy-java](https://github.com/xerial/snappy-java)
+2. 🎉 Merged PR [#1316](https://github.com/apache/tsfile/pull/1316) in [apache/tsfile](https://github.com/apache/tsfile)
+3. ❗ Opened issue [#214](https://github.com/yawkat/lz4-java/issues/214) in [yawkat/lz4-java](https://github.com/yawkat/lz4-java)
+4. 🎉 Merged PR [#1319](https://github.com/apache/tsfile/pull/1319) in [apache/tsfile](https://github.com/apache/tsfile)
+5. 💪 Opened PR [#1319](https://github.com/apache/tsfile/pull/1319) in [apache/tsfile](https://github.com/apache/tsfile)
+6. 🎉 Merged PR [#1318](https://github.com/apache/tsfile/pull/1318) in [apache/tsfile](https://github.com/apache/tsfile)
+7. 💪 Opened PR [#1318](https://github.com/apache/tsfile/pull/1318) in [apache/tsfile](https://github.com/apache/tsfile)
+8. 💪 Opened PR [#19809](https://github.com/apache/iotdb/pull/19809) in [apache/iotdb](https://github.com/apache/iotdb)
+9. 💪 Opened PR [#1316](https://github.com/apache/tsfile/pull/1316) in [apache/tsfile](https://github.com/apache/tsfile)
+10. 🎉 Merged PR [#19797](https://github.com/apache/iotdb/pull/19797) in [apache/iotdb](https://github.com/apache/iotdb)
 <!--END_SECTION:activity-->
 
 <!--

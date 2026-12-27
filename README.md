@@ -6,13 +6,13 @@
    
 Joined Github **9** years ago.
 
-Since then I pushed **4381** commits, opened **70** issues, submitted **1522** pull requests, received **1** stars across **19** personal projects and contributed to **37** public repositories.
+Since then I pushed **4381** commits, opened **71** issues, submitted **1523** pull requests, received **1** stars across **20** personal projects and contributed to **38** public repositories.
 
 Most used languages across my projects:
 
-![Java](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23b07219&message=Java%EF%B8%B174.8%25)
+![Java](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23b07219&message=Java%EF%B8%B174.7%25)
 ![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%EF%B8%B15.1%25)
-![C++](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f34b7d&message=C%2B%2B%EF%B8%B14.9%25)
+![C++](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f34b7d&message=C%2B%2B%EF%B8%B15%25)
 ![Go](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%2300ADD8&message=Go%EF%B8%B12.6%25)
 ![C#](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%237355dd&message=C%23%EF%B8%B11.8%25)
 ![Less](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%231d365d&message=Less%EF%B8%B11.5%25)
@@ -32,16 +32,6 @@ Most used languages across my projects:
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#19819](https://github.com/apache/iotdb/pull/19819) in [apache/iotdb](https://github.com/apache/iotdb)
-2. ❗ Opened issue [#800](https://github.com/xerial/snappy-java/issues/800) in [xerial/snappy-java](https://github.com/xerial/snappy-java)
-3. 🎉 Merged PR [#1316](https://github.com/apache/tsfile/pull/1316) in [apache/tsfile](https://github.com/apache/tsfile)
-4. ❗ Opened issue [#214](https://github.com/yawkat/lz4-java/issues/214) in [yawkat/lz4-java](https://github.com/yawkat/lz4-java)
-5. 🎉 Merged PR [#1319](https://github.com/apache/tsfile/pull/1319) in [apache/tsfile](https://github.com/apache/tsfile)
-6. 💪 Opened PR [#1319](https://github.com/apache/tsfile/pull/1319) in [apache/tsfile](https://github.com/apache/tsfile)
-7. 🎉 Merged PR [#1318](https://github.com/apache/tsfile/pull/1318) in [apache/tsfile](https://github.com/apache/tsfile)
-8. 💪 Opened PR [#1318](https://github.com/apache/tsfile/pull/1318) in [apache/tsfile](https://github.com/apache/tsfile)
-9. 💪 Opened PR [#19809](https://github.com/apache/iotdb/pull/19809) in [apache/iotdb](https://github.com/apache/iotdb)
-10. 💪 Opened PR [#1316](https://github.com/apache/tsfile/pull/1316) in [apache/tsfile](https://github.com/apache/tsfile)
 <!--END_SECTION:activity-->
 
 <!--

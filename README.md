@@ -6,7 +6,7 @@
    
 Joined Github **9** years ago.
 
-Since then I pushed **4383** commits, opened **71** issues, submitted **1523** pull requests, received **1** stars across **20** personal projects and contributed to **38** public repositories.
+Since then I pushed **4383** commits, opened **72** issues, submitted **1525** pull requests, received **1** stars across **20** personal projects and contributed to **38** public repositories.
 
 Most used languages across my projects:
 
@@ -32,16 +32,6 @@ Most used languages across my projects:
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#215](https://github.com/yawkat/lz4-java/issues/215#issuecomment-8152999889) in [yawkat/lz4-java](https://github.com/yawkat/lz4-java)
-2. 🗣 Commented on [#19843](https://github.com/apache/iotdb/pull/19843#issuecomment-8147495122) in [apache/iotdb](https://github.com/apache/iotdb)
-3. 💪 Opened PR [#19843](https://github.com/apache/iotdb/pull/19843) in [apache/iotdb](https://github.com/apache/iotdb)
-4. 🗣 Commented on [#1333](https://github.com/apache/tsfile/pull/1333#issuecomment-8143712322) in [apache/tsfile](https://github.com/apache/tsfile)
-5. 💪 Opened PR [#1333](https://github.com/apache/tsfile/pull/1333) in [apache/tsfile](https://github.com/apache/tsfile)
-6. ℹ️ Labeled issue [#1332](https://github.com/apache/tsfile/issues/1332) in [apache/tsfile](https://github.com/apache/tsfile)
-7. ❗ Opened issue [#1332](https://github.com/apache/tsfile/issues/1332) in [apache/tsfile](https://github.com/apache/tsfile)
-8. 🎉 Merged PR [#19819](https://github.com/apache/iotdb/pull/19819) in [apache/iotdb](https://github.com/apache/iotdb)
-9. 🎉 Merged PR [#19809](https://github.com/apache/iotdb/pull/19809) in [apache/iotdb](https://github.com/apache/iotdb)
-10. 💪 Opened PR [#19819](https://github.com/apache/iotdb/pull/19819) in [apache/iotdb](https://github.com/apache/iotdb)
 <!--END_SECTION:activity-->
 
 <!--

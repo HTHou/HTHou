@@ -32,6 +32,16 @@ Most used languages across my projects:
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
+1. 🗣 Commented on [#215](https://github.com/yawkat/lz4-java/issues/215#issuecomment-8170732082) in [yawkat/lz4-java](https://github.com/yawkat/lz4-java)
+2. 🗣 Commented on [#1333](https://github.com/apache/tsfile/pull/1333#issuecomment-8170412173) in [apache/tsfile](https://github.com/apache/tsfile)
+3. 🗣 Commented on [#215](https://github.com/yawkat/lz4-java/issues/215#issuecomment-8152999889) in [yawkat/lz4-java](https://github.com/yawkat/lz4-java)
+4. 🗣 Commented on [#19843](https://github.com/apache/iotdb/pull/19843#issuecomment-8147495122) in [apache/iotdb](https://github.com/apache/iotdb)
+5. 💪 Opened PR [#19843](https://github.com/apache/iotdb/pull/19843) in [apache/iotdb](https://github.com/apache/iotdb)
+6. 🗣 Commented on [#1333](https://github.com/apache/tsfile/pull/1333#issuecomment-8143712322) in [apache/tsfile](https://github.com/apache/tsfile)
+7. 💪 Opened PR [#1333](https://github.com/apache/tsfile/pull/1333) in [apache/tsfile](https://github.com/apache/tsfile)
+8. ℹ️ Labeled issue [#1332](https://github.com/apache/tsfile/issues/1332) in [apache/tsfile](https://github.com/apache/tsfile)
+9. ❗ Opened issue [#1332](https://github.com/apache/tsfile/issues/1332) in [apache/tsfile](https://github.com/apache/tsfile)
+10. 🎉 Merged PR [#19819](https://github.com/apache/iotdb/pull/19819) in [apache/iotdb](https://github.com/apache/iotdb)
 <!--END_SECTION:activity-->
 
 <!--

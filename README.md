@@ -32,6 +32,16 @@ Most used languages across my projects:
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
+1. 🔒 Closed issue [#551](https://github.com/apache/tsfile/issues/551) in [apache/tsfile](https://github.com/apache/tsfile)
+2. 🔒 Closed issue [#501](https://github.com/apache/tsfile/issues/501) in [apache/tsfile](https://github.com/apache/tsfile)
+3. 🎉 Merged PR [#1333](https://github.com/apache/tsfile/pull/1333) in [apache/tsfile](https://github.com/apache/tsfile)
+4. 🔒 Closed issue [#1332](https://github.com/apache/tsfile/issues/1332) in [apache/tsfile](https://github.com/apache/tsfile)
+5. 🗣 Commented on [#214](https://github.com/yawkat/lz4-java/issues/214#issuecomment-8178957352) in [yawkat/lz4-java](https://github.com/yawkat/lz4-java)
+6. 💪 Opened PR [#217](https://github.com/yawkat/lz4-java/pull/217) in [yawkat/lz4-java](https://github.com/yawkat/lz4-java)
+7. 💪 Opened PR [#216](https://github.com/yawkat/lz4-java/pull/216) in [yawkat/lz4-java](https://github.com/yawkat/lz4-java)
+8. 🗣 Commented on [#214](https://github.com/yawkat/lz4-java/issues/214#issuecomment-8177761737) in [yawkat/lz4-java](https://github.com/yawkat/lz4-java)
+9. ❗ Opened issue [#257118](https://github.com/llvm/llvm-project/issues/257118) in [llvm/llvm-project](https://github.com/llvm/llvm-project)
+10. 🎉 Merged PR [#19843](https://github.com/apache/iotdb/pull/19843) in [apache/iotdb](https://github.com/apache/iotdb)
 <!--END_SECTION:activity-->
 
 <!--

@@ -6,7 +6,7 @@
    
 Joined Github **9** years ago.
 
-Since then I pushed **4391** commits, opened **73** issues, submitted **1534** pull requests, received **1** stars across **20** personal projects and contributed to **39** public repositories.
+Since then I pushed **4391** commits, opened **73** issues, submitted **1535** pull requests, received **1** stars across **20** personal projects and contributed to **39** public repositories.
 
 Most used languages across my projects:
 
@@ -32,16 +32,6 @@ Most used languages across my projects:
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#19899](https://github.com/apache/iotdb/pull/19899) in [apache/iotdb](https://github.com/apache/iotdb)
-2. 🎉 Merged PR [#19897](https://github.com/apache/iotdb/pull/19897) in [apache/iotdb](https://github.com/apache/iotdb)
-3. 💪 Opened PR [#19897](https://github.com/apache/iotdb/pull/19897) in [apache/iotdb](https://github.com/apache/iotdb)
-4. 💪 Opened PR [#1350](https://github.com/apache/tsfile/pull/1350) in [apache/tsfile](https://github.com/apache/tsfile)
-5. 🎉 Merged PR [#19881](https://github.com/apache/iotdb/pull/19881) in [apache/iotdb](https://github.com/apache/iotdb)
-6. 💪 Opened PR [#19881](https://github.com/apache/iotdb/pull/19881) in [apache/iotdb](https://github.com/apache/iotdb)
-7. 🎉 Merged PR [#19871](https://github.com/apache/iotdb/pull/19871) in [apache/iotdb](https://github.com/apache/iotdb)
-8. 🎉 Merged PR [#19872](https://github.com/apache/iotdb/pull/19872) in [apache/iotdb](https://github.com/apache/iotdb)
-9. 💪 Opened PR [#19872](https://github.com/apache/iotdb/pull/19872) in [apache/iotdb](https://github.com/apache/iotdb)
-10. 💪 Opened PR [#19871](https://github.com/apache/iotdb/pull/19871) in [apache/iotdb](https://github.com/apache/iotdb)
 <!--END_SECTION:activity-->
 
 <!--

@@ -32,16 +32,6 @@ Most used languages across my projects:
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#19897](https://github.com/apache/iotdb/pull/19897) in [apache/iotdb](https://github.com/apache/iotdb)
-2. 💪 Opened PR [#19897](https://github.com/apache/iotdb/pull/19897) in [apache/iotdb](https://github.com/apache/iotdb)
-3. 💪 Opened PR [#1350](https://github.com/apache/tsfile/pull/1350) in [apache/tsfile](https://github.com/apache/tsfile)
-4. 🎉 Merged PR [#19881](https://github.com/apache/iotdb/pull/19881) in [apache/iotdb](https://github.com/apache/iotdb)
-5. 💪 Opened PR [#19881](https://github.com/apache/iotdb/pull/19881) in [apache/iotdb](https://github.com/apache/iotdb)
-6. 🎉 Merged PR [#19871](https://github.com/apache/iotdb/pull/19871) in [apache/iotdb](https://github.com/apache/iotdb)
-7. 🎉 Merged PR [#19872](https://github.com/apache/iotdb/pull/19872) in [apache/iotdb](https://github.com/apache/iotdb)
-8. 💪 Opened PR [#19872](https://github.com/apache/iotdb/pull/19872) in [apache/iotdb](https://github.com/apache/iotdb)
-9. 💪 Opened PR [#19871](https://github.com/apache/iotdb/pull/19871) in [apache/iotdb](https://github.com/apache/iotdb)
-10. 🎉 Merged PR [#19869](https://github.com/apache/iotdb/pull/19869) in [apache/iotdb](https://github.com/apache/iotdb)
 <!--END_SECTION:activity-->
 
 <!--
